@@ -1,0 +1,27 @@
+# Локальные данные и секреты
+data/config.json
+data/last_results.json
+data/cache/
+data/icons/
+data/history.db
+data/history.db-wal
+data/history.db-shm
+data/dead_items.json
+data/discovery.json
+data/portfolio.db
+data/market.db
+data/market.db-wal
+data/market.db-shm
+data/app.log
+data/launcher.log
+data/catalog.json
+data/barter_recipes.json
+
+# Сборка
+build/
+dist/
+*.exe
+
+# Python
+__pycache__/
+*.pyc
